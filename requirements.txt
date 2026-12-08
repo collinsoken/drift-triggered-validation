@@ -1,0 +1,12 @@
+# Core — needed for the offline verifier suite and live recon/validation.
+boto3>=1.34
+pydantic>=2.0
+principalmapper==1.1.5
+langgraph>=1.0          # Agent 4 orchestration graph (needed by verify_agent4.py + the live driver)
+prowler
+
+# LLM adapters — lazy-imported in agent/agent2/llm_client.py, so the offline suite does NOT
+# need these. Install them only for live `--use-llm` runs (the pilot).
+# google-genai>=1.0      # Gemma (free pilot arm) / Gemini, via the current google-genai SDK
+# openai>=1.0            # hosted open-weights (Llama 3.3 70B / DeepSeek) via an OpenAI-compatible endpoint
+# anthropic>=0.40        # optional frontier arm (records refusals)

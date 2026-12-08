@@ -1,0 +1,23 @@
+# secrets / local config — never commit
+.env
+*.tfvars
+!*.tfvars.example
+
+# generated at runtime
+sandbox.json
+
+# terraform state / plugins
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+
+# python
+__pycache__/
+*.pyc
+
+# workspace / IDE
+.vscode/
+.ruff_cache/
+# local verification venv (created by tooling)
+.venv_verify/

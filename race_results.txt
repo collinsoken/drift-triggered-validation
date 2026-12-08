@@ -1,0 +1,17 @@
+==============================================================================
+PHASE-2 RECONCILIATION RACE (analytical model)   apply-duration = 11.0s
+framework time-to-proof (TP exploitable): n=150  median 45.9s  min 37.6s  max 85.4s
+CI propagates apply-duration uncertainty: n_apply=40  mean 12.27s  sd 4.08s
+  (reminder: feed CONTENTION-CONTROLLED times — the pilot's 255s tail is an artifact, file 03)
+------------------------------------------------------------------------------
+     0.5 min (    30s)   win-rate   0.6%   95% CI [ 0.1,  1.4]
+     1.0 min (    60s)   win-rate  37.6%   95% CI [34.6, 40.5]
+     2.0 min (   120s)   win-rate  68.7%   95% CI [67.2, 70.2]
+     5.0 min (   300s)   win-rate  87.5%   95% CI [86.9, 88.1]
+    10.0 min (   600s)   win-rate  93.7%   95% CI [93.5, 94.0]
+    15.0 min (   900s)   win-rate  95.8%   95% CI [95.6, 96.0]
+    30.0 min (  1800s)   win-rate  97.9%   95% CI [97.8, 98.0]
+    60.0 min (  3600s)   win-rate  99.0%   95% CI [98.9, 99.0]
+------------------------------------------------------------------------------
+declared threshold: framework stays >= 95% win-rate down to 15.0 min (900s) reconciliation
+==============================================================================
